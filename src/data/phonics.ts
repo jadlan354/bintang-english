@@ -1,0 +1,38 @@
+import { PhonicsItem } from '../types/learning';
+
+export const PHONICS_ITEMS: PhonicsItem[] = [
+  { id: 'p-a', symbol: 'A', type: 'letter', soundHintId: 'Dibaca "e" lebar (æ) atau "ei"', speakText: 'A. eh. Apple.', exampleWord: 'Apple', exampleMeaningId: 'Apel', emoji: '🍎', color: 'bg-rose-100 text-rose-700 border-rose-300' },
+  { id: 'p-b', symbol: 'B', type: 'letter', soundHintId: 'Bunyi lembut "beh"', speakText: 'B. buh. Book.', exampleWord: 'Book', exampleMeaningId: 'Buku', emoji: '📖', color: 'bg-sky-100 text-sky-700 border-sky-300' },
+  { id: 'p-c', symbol: 'C', type: 'letter', soundHintId: 'Bunyi "keh" (di depan a/o/u)', speakText: 'C. kuh. Cat.', exampleWord: 'Cat', exampleMeaningId: 'Kucing', emoji: '🐱', color: 'bg-amber-100 text-amber-700 border-amber-300' },
+  { id: 'p-d', symbol: 'D', type: 'letter', soundHintId: 'Bunyi "deh"', speakText: 'D. duh. Dog.', exampleWord: 'Dog', exampleMeaningId: 'Anjing', emoji: '🐶', color: 'bg-emerald-100 text-emerald-700 border-emerald-300' },
+  { id: 'p-e', symbol: 'E', type: 'letter', soundHintId: 'Bunyi pendek "eh"', speakText: 'E. eh. Egg.', exampleWord: 'Egg', exampleMeaningId: 'Telur', emoji: '🥚', color: 'bg-yellow-100 text-yellow-800 border-yellow-300' },
+  { id: 'p-f', symbol: 'F', type: 'letter', soundHintId: 'Gigi atas sentuh bibir: "fff"', speakText: 'F. fuh. Fish.', exampleWord: 'Fish', exampleMeaningId: 'Ikan', emoji: '🐠', color: 'bg-cyan-100 text-cyan-700 border-cyan-300' },
+  { id: 'p-g', symbol: 'G', type: 'letter', soundHintId: 'Bunyi "geh"', speakText: 'G. guh. Green.', exampleWord: 'Green', exampleMeaningId: 'Hijau', emoji: '🟢', color: 'bg-green-100 text-green-700 border-green-300' },
+  { id: 'p-h', symbol: 'H', type: 'letter', soundHintId: 'Hembusan napas "hhh"', speakText: 'H. huh. Hat.', exampleWord: 'Hat', exampleMeaningId: 'Topi', emoji: '🧢', color: 'bg-indigo-100 text-indigo-700 border-indigo-300' },
+  { id: 'p-i', symbol: 'I', type: 'letter', soundHintId: 'Bunyi pendek "ih"', speakText: 'I. ih. Igloo.', exampleWord: 'Igloo', exampleMeaningId: 'Rumah Es', emoji: '🧊', color: 'bg-blue-100 text-blue-700 border-blue-300' },
+  { id: 'p-j', symbol: 'J', type: 'letter', soundHintId: 'Bunyi "jeh"', speakText: 'J. juh. Jacket.', exampleWord: 'Jacket', exampleMeaningId: 'Jaket', emoji: '🧥', color: 'bg-violet-100 text-violet-700 border-violet-300' },
+  { id: 'p-k', symbol: 'K', type: 'letter', soundHintId: 'Bunyi tegas "keh"', speakText: 'K. kuh. Kite.', exampleWord: 'Kite', exampleMeaningId: 'Layangan', emoji: '🪁', color: 'bg-pink-100 text-pink-700 border-pink-300' },
+  { id: 'p-l', symbol: 'L', type: 'letter', soundHintId: 'Bunyi "lll" lidah ke langit mulut', speakText: 'L. luh. Lion.', exampleWord: 'Lion', exampleMeaningId: 'Singa', emoji: '🦁', color: 'bg-orange-100 text-orange-700 border-orange-300' },
+  { id: 'p-m', symbol: 'M', type: 'letter', soundHintId: 'Bibir rapat "mmm"', speakText: 'M. muh. Milk.', exampleWord: 'Milk', exampleMeaningId: 'Susu', emoji: '🥛', color: 'bg-teal-100 text-teal-700 border-teal-300' },
+  { id: 'p-n', symbol: 'N', type: 'letter', soundHintId: 'Bunyi "nnn"', speakText: 'N. nuh. Nest.', exampleWord: 'Nest', exampleMeaningId: 'Sarang Burung', emoji: '🪺', color: 'bg-amber-100 text-amber-800 border-amber-300' },
+  { id: 'p-o', symbol: 'O', type: 'letter', soundHintId: 'Mulut bulat "oh"', speakText: 'O. ah. Orange.', exampleWord: 'Orange', exampleMeaningId: 'Jeruk', emoji: '🍊', color: 'bg-orange-100 text-orange-700 border-orange-300' },
+  { id: 'p-p', symbol: 'P', type: 'letter', soundHintId: 'Letupan ringan "puh"', speakText: 'P. puh. Pencil.', exampleWord: 'Pencil', exampleMeaningId: 'Pensil', emoji: '✏️', color: 'bg-yellow-100 text-yellow-800 border-yellow-300' },
+  { id: 'p-q', symbol: 'Q', type: 'letter', soundHintId: 'Biasa diikuti U menjadi "kwuh"', speakText: 'Q. kwuh. Queen.', exampleWord: 'Queen', exampleMeaningId: 'Ratu', emoji: '👑', color: 'bg-purple-100 text-purple-700 border-purple-300' },
+  { id: 'p-r', symbol: 'R', type: 'letter', soundHintId: 'Lidah melengkung lembut "rrr"', speakText: 'R. ruh. Rabbit.', exampleWord: 'Rabbit', exampleMeaningId: 'Kelinci', emoji: '🐰', color: 'bg-rose-100 text-rose-700 border-rose-300' },
+  { id: 'p-s', symbol: 'S', type: 'letter', soundHintId: 'Desis ular "sss"', speakText: 'S. suh. Sun.', exampleWord: 'Sun', exampleMeaningId: 'Matahari', emoji: '☀️', color: 'bg-amber-100 text-amber-700 border-amber-300' },
+  { id: 'p-t', symbol: 'T', type: 'letter', soundHintId: 'Bunyi "teh"', speakText: 'T. tuh. Tree.', exampleWord: 'Tree', exampleMeaningId: 'Pohon', emoji: '🌳', color: 'bg-emerald-100 text-emerald-700 border-emerald-300' },
+  { id: 'p-u', symbol: 'U', type: 'letter', soundHintId: 'Bunyi pendek "ah" (seperti umbrella)', speakText: 'U. uh. Umbrella.', exampleWord: 'Umbrella', exampleMeaningId: 'Payung', emoji: '☂️', color: 'bg-sky-100 text-sky-700 border-sky-300' },
+  { id: 'p-v', symbol: 'V', type: 'letter', soundHintId: 'Getarkan bibir "vvv"', speakText: 'V. vuh. Violin.', exampleWord: 'Violin', exampleMeaningId: 'Biola', emoji: '🎻', color: 'bg-indigo-100 text-indigo-700 border-indigo-300' },
+  { id: 'p-w', symbol: 'W', type: 'letter', soundHintId: 'Bibir membulat "wuh"', speakText: 'W. wuh. Water.', exampleWord: 'Water', exampleMeaningId: 'Air', emoji: '💧', color: 'bg-cyan-100 text-cyan-700 border-cyan-300' },
+  { id: 'p-x', symbol: 'X', type: 'letter', soundHintId: 'Bunyi "ks" (seperti box / fox)', speakText: 'X. ks. Box.', exampleWord: 'Box', exampleMeaningId: 'Kotak', emoji: '📦', color: 'bg-orange-100 text-orange-800 border-orange-300' },
+  { id: 'p-y', symbol: 'Y', type: 'letter', soundHintId: 'Bunyi "yuh"', speakText: 'Y. yuh. Yellow.', exampleWord: 'Yellow', exampleMeaningId: 'Kuning', emoji: '🟡', color: 'bg-yellow-100 text-yellow-800 border-yellow-300' },
+  { id: 'p-z', symbol: 'Z', type: 'letter', soundHintId: 'Dengung lebah "zzz"', speakText: 'Z. zuh. Zebra.', exampleWord: 'Zebra', exampleMeaningId: 'Zebra', emoji: '🦓', color: 'bg-slate-100 text-slate-700 border-slate-300' },
+
+  // Digraphs & Vowel Teams (Sangat penting untuk anak SD!)
+  { id: 'd-ch', symbol: 'CH', type: 'digraph', soundHintId: 'Bunyi seperti "c" pada "cinta"', speakText: 'C H. chuh. Chair.', exampleWord: 'Chair', exampleMeaningId: 'Kursi', emoji: '🪑', color: 'bg-violet-100 text-violet-800 border-violet-300' },
+  { id: 'd-sh', symbol: 'SH', type: 'digraph', soundHintId: 'Bunyi lembut seperti menyuruh diam "sssh!"', speakText: 'S H. shuh. Shoes.', exampleWord: 'Shoes', exampleMeaningId: 'Sepatu', emoji: '👟', color: 'bg-pink-100 text-pink-800 border-pink-300' },
+  { id: 'd-th', symbol: 'TH', type: 'digraph', soundHintId: 'Ujung lidah sedikit di antara gigi', speakText: 'T H. thuh. Thank you.', exampleWord: 'Thank You', exampleMeaningId: 'Terima Kasih', emoji: '🙏', color: 'bg-indigo-100 text-indigo-800 border-indigo-300' },
+  { id: 'd-ee', symbol: 'EE', type: 'digraph', soundHintId: 'Dibaca "i" panjang (iii)', speakText: 'E E. eee. Tree.', exampleWord: 'Tree', exampleMeaningId: 'Pohon', emoji: '🌳', color: 'bg-emerald-100 text-emerald-800 border-emerald-300' },
+  { id: 'd-oo', symbol: 'OO', type: 'digraph', soundHintId: 'Dibaca "u" pendek/panjang (book/moon)', speakText: 'O O. oo. Book.', exampleWord: 'Book', exampleMeaningId: 'Buku', emoji: '📖', color: 'bg-amber-100 text-amber-800 border-amber-300' },
+  { id: 'd-ar', symbol: 'AR', type: 'digraph', soundHintId: 'Dibaca jelas "ar"', speakText: 'A R. ar. Star.', exampleWord: 'Star', exampleMeaningId: 'Bintang', emoji: '⭐', color: 'bg-yellow-100 text-yellow-800 border-yellow-300' },
+];

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="96" cy="96" r="18" fill="#BAE6FD" opacity="0.55" />
+  <circle cx="420" cy="112" r="24" fill="#FDE047" opacity="0.45" />
+  <circle cx="416" cy="404" r="14" fill="#BAE6FD" opacity="0.5" />
+  <!-- Owl body -->
+  <ellipse cx="256" cy="296" rx="132" ry="138" fill="#6366F1" />
+  <ellipse cx="256" cy="316" rx="88" ry="96" fill="#EEF2FF" />
+  <!-- Ear tufts -->
+  <polygon points="146,184 128,116 196,154" fill="#4338CA" />
+  <polygon points="366,184 384,116 316,154" fill="#4338CA" />
+  <!-- Wings -->
+  <ellipse cx="122" cy="306" rx="34" ry="74" transform="rotate(14 122 306)" fill="#4F46E5" />
+  <ellipse cx="390" cy="306" rx="34" ry="74" transform="rotate(-14 390 306)" fill="#4F46E5" />
+  <!-- Eye patches -->
+  <circle cx="204" cy="222" r="52" fill="#FFFFFF" />
+  <circle cx="308" cy="222" r="52" fill="#FFFFFF" />
+  <circle cx="208" cy="224" r="26" fill="#1E1B4B" />
+  <circle cx="304" cy="224" r="26" fill="#1E1B4B" />
+  <circle cx="218" cy="214" r="9" fill="#FFFFFF" />
+  <circle cx="314" cy="214" r="9" fill="#FFFFFF" />
+  <!-- Beak -->
+  <polygon points="236,248 276,248 256,282" fill="#F59E0B" />
+  <!-- Star badge -->
+  <polygon points="256,316 269,343 299,347 277,368 282,398 256,384 230,398 235,368 213,347 243,343" fill="url(#gold)" />
+  <!-- Feet -->
+  <ellipse cx="212" cy="434" rx="28" ry="14" fill="#F59E0B" />
+  <ellipse cx="300" cy="434" rx="28" ry="14" fill="#F59E0B" />
+</svg>
